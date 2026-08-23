@@ -1,0 +1,49 @@
+======================================================================
+REPORT Z OBSAHOVEJ ANALYZY KORPUSU
+======================================================================
+Všetky nájdené PDF: 79
+Úspešne spracované dokumenty: 79
+Problematické dokumenty: 0
+Dokumenty bez zhody: 0
+Počet slov v korpuse: 1893601
+Celkový počet výskytov kategórie A: 22577
+Celkový počet výskytov kategórie B: 3150
+Celkový počet výskytov spolu: 25727
+
+Relatívna frekvencia A na 10000 slov: 119.2279
+Relatívna frekvencia B na 10000 slov: 16.635
+Relatívna frekvencia spolu na 10000 slov: 135.8628
+
+----------------------------------------------------------------------
+KATEGÓRIE V KORPUSE
+----------------------------------------------------------------------
+A_Technicko_procesne: frekvencia=22577, document_frequency=78, podiel_dokumentov=98.73 %, na_10000_slov=119.2279
+B_Makroekonomicke_a_kaskadove: frekvencia=3150, document_frequency=69, podiel_dokumentov=87.34 %, na_10000_slov=16.635
+
+----------------------------------------------------------------------
+TOP 10 TERMÍNOV V KORPUSE
+----------------------------------------------------------------------
+A_Technicko_procesne | incident | frekvencia=4111 | document_frequency=65 | podiel_dokumentov=82.28 %
+A_Technicko_procesne | cybersecurity | frekvencia=3925 | document_frequency=57 | podiel_dokumentov=72.15 %
+A_Technicko_procesne | resilience | frekvencia=3654 | document_frequency=63 | podiel_dokumentov=79.75 %
+A_Technicko_procesne | vulnerabilit | frekvencia=2499 | document_frequency=67 | podiel_dokumentov=84.81 %
+A_Technicko_procesne | breach | frekvencia=2101 | document_frequency=52 | podiel_dokumentov=65.82 %
+B_Makroekonomicke_a_kaskadove | supply chain | frekvencia=1897 | document_frequency=51 | podiel_dokumentov=64.56 %
+A_Technicko_procesne | ransomware | frekvencia=1555 | document_frequency=43 | podiel_dokumentov=54.43 %
+A_Technicko_procesne | risk management | frekvencia=1192 | document_frequency=48 | podiel_dokumentov=60.76 %
+A_Technicko_procesne | phishing | frekvencia=755 | document_frequency=41 | podiel_dokumentov=51.9 %
+A_Technicko_procesne | malware | frekvencia=748 | document_frequency=41 | podiel_dokumentov=51.9 %
+
+----------------------------------------------------------------------
+TOP 10 DOKUMENTOV PODĽA CELKOVEJ RELATÍVNEJ FREKVENCIE
+----------------------------------------------------------------------
+adpr2025bp-cybersecurity-digital-economic-transformations.pdf | spolu=472 | na_10000_slov=384.3335 | pocet_slov=12281
+World_Bank_Economic_Costs_of_Cyber_Incidents.pdf | spolu=526 | na_10000_slov=363.5107 | pocet_slov=14470
+WEF-Global-Cybersecurity-Outlook-2026.pdf | spolu=655 | na_10000_slov=326.5693 | pocet_slov=20057
+Finance TL 2024_Final.pdf | spolu=391 | na_10000_slov=323.7023 | pocet_slov=12079
+Health Threat Landscape.pdf | spolu=466 | na_10000_slov=323.2519 | pocet_slov=14416
+ENISA Threat Landscape 2024_0.pdf | spolu=1474 | na_10000_slov=288.4032 | pocet_slov=51109
+NIS Investments 2025 - Main report.pdf | spolu=232 | na_10000_slov=286.2784 | pocet_slov=8104
+NIST.SP.800-161r1-upd1.pdf | spolu=3267 | na_10000_slov=280.2247 | pocet_slov=116585
+2024_Report_on_the_State_of_Cybersecurity_in_the_Czech_Republic.pdf | spolu=366 | na_10000_slov=277.1468 | pocet_slov=13206
+2024-dbir-data-breach-investigations-report.pdf | spolu=878 | na_10000_slov=268.3866 | pocet_slov=32714

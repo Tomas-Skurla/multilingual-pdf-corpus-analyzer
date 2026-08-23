@@ -1,0 +1,9 @@
+Subor;Kategoria;Termin;Ocakavana_frekvencia;Jazyk;Poznamka
+english-example.pdf;A_Technicko_procesne;incident response;2;en;two reviewed complete-phrase matches
+english-example.pdf;B_Makroekonomicke_a_kaskadove;gdp;0;en;negative boundary case containing GDPR but not GDP
+slovak-example.pdf;A_Technicko_procesne;kybernetická bezpečnosť;1;sk;accented exact phrase
+slovak-example.pdf;B_Makroekonomicke_a_kaskadove;dodávateľsk;2;sk;two accepted inflected prefix matches
+german-example.pdf;A_Technicko_procesne;cybersicherheit;1;de;German language variant
+german-example.pdf;B_Makroekonomicke_a_kaskadove;lieferkette;0;de;reviewed negative row
+french-example.pdf;A_Technicko_procesne;cybersécurité;1;fr;accented French variant
+french-example.pdf;B_Makroekonomicke_a_kaskadove;pib;1;fr;exact macroeconomic abbreviation

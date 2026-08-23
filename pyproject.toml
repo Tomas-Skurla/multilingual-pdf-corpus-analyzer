@@ -1,0 +1,47 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "corpus-analysis"
+version = "1.1.0"
+description = "Reproducible multilingual keyword analysis for PDF corpora"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "matplotlib>=3.8",
+    "openpyxl>=3.1",
+    "pandas>=2.0",
+    "pdfplumber>=0.11",
+    "pypdf>=5.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "mypy>=1.17",
+    "ruff>=0.12",
+]
+
+[project.scripts]
+corpus-analyze = "corpus_analysis.cli:analysis_main"
+corpus-evaluate = "corpus_analysis.evaluation:evaluation_main"
+corpus-treemap = "corpus_analysis.treemap:main"
+
+[tool.setuptools.packages.find]
+include = ["corpus_analysis*"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "SIM", "UP"]
+
+[tool.mypy]
+python_version = "3.10"
+no_site_packages = true
+check_untyped_defs = true
+disallow_untyped_defs = true
+ignore_missing_imports = true
+warn_return_any = true
+warn_unused_ignores = true

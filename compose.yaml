@@ -1,0 +1,15 @@
+services:
+  corpus:
+    build:
+      context: .
+      target: runtime
+    image: corpus-analysis:local
+    volumes:
+      - ${CORPUS_INPUT_DIR:-./Analyza_Korpus}:/input:ro
+      - ${CORPUS_OUTPUT_DIR:-./docker-output}:/output
+    command:
+      - corpus-analyze
+      - --corpus-dir
+      - /input
+      - --output-dir
+      - /output
