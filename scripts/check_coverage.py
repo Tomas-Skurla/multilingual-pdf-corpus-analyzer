@@ -23,6 +23,10 @@ def _source_filename(frame: FrameType) -> str | None:
 
 
 def _executable_lines(code: CodeType) -> set[int]:
+    # Python 3.14 emits lazy annotation helpers that are not production bodies.
+    if code.co_name == "__annotate__" and code.co_varnames[:1] == ("format",):
+        return set()
+
     lines = {
         line_number
         for _start, _end, line_number in code.co_lines()
